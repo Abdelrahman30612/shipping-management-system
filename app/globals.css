@@ -58,3 +58,37 @@ tr:last-child td{border-bottom:0}
 .step:not(.done){opacity:.45}
 .hint{color:var(--muted);font-size:13px}
 @media(max-width:700px){.form{grid-template-columns:1fr}th:nth-child(4),td:nth-child(4){display:none}}
+.two-col{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin:14px 0}
+.chart{width:100%;height:auto}
+.alerts{margin:14px 0;border-color:#3a2d10}
+.alerts h3{margin-bottom:10px}
+.alerts ul{list-style:none;display:grid;gap:8px;font-size:14px}
+.alerts li{padding:9px 12px;border-radius:10px;background:#171208;color:#fcd34d}
+.alerts li.danger{background:#1d0d0d;color:#fca5a5}
+.mini-row{display:flex;justify-content:space-between;align-items:center;gap:10px;padding:9px 0;border-bottom:1px solid var(--line);font-size:14px;flex-wrap:wrap}
+.mini-row:last-child{border-bottom:0}
+th.sortable{cursor:pointer;user-select:none}
+th.sortable:hover{color:var(--emerald2)}
+.status-select{border:0;border-radius:999px;padding:6px 10px;font-size:12px;font-weight:700;cursor:pointer}
+.status-select option{background:var(--panel2);color:var(--text)}
+.btn:disabled{opacity:.45;cursor:not-allowed}
+.toast{position:fixed;bottom:22px;inset-inline-start:50%;transform:translateX(50%);background:var(--emerald);color:#04120c;font-weight:700;padding:12px 22px;border-radius:999px;z-index:80;box-shadow:0 10px 30px rgba(0,0,0,.5);font-size:14px}
+.label-modal{max-width:480px}
+.ship-label{background:#fff;color:#111;border-radius:12px;padding:20px}
+.label-head{display:flex;justify-content:space-between;align-items:center;font-size:18px;border-bottom:2px solid #111;padding-bottom:10px}
+.barcode{display:flex;align-items:stretch;gap:2px;height:56px;margin:14px 0}
+.barcode i{background:#111;display:block}
+.label-grid{display:grid;grid-template-columns:1fr 1fr;gap:12px;font-size:14px}
+.label-grid span{display:block;color:#666;font-size:12px;margin-bottom:2px}
+.label-notes{margin-top:12px;font-size:13px;color:#444}
+@media(max-width:860px){.two-col{grid-template-columns:1fr}}
+@media(max-width:700px){.toolbar>*{flex:1 1 auto}.actions{flex-wrap:wrap}th:nth-child(6),td:nth-child(6){display:none}}
+@media print{
+  body{background:#fff}
+  .wrap>*:not(.overlay){display:none!important}
+  .toast{display:none!important}
+  .overlay{position:static;background:none;padding:0}
+  .overlay .modal{box-shadow:none;border:0;padding:0;max-width:none}
+  .no-print{display:none!important}
+  .ship-label{border:2px solid #111}
+}
